@@ -1,0 +1,12 @@
+<rss version="2.0"><channel>
+  <item>
+    <title>Nvidia unveils new GPU</title>
+    <link>https://example.com/story-two</link>
+    <description>Second summary</description>
+  </item>
+  <item>
+    <title>Best GPU deals</title>
+    <link>https://example.com/deals</link>
+    <description></description>
+  </item>
+</channel></rss>

@@ -1,0 +1,20 @@
+{
+  "expected_cards": [
+    "Nvidia launches new GPU",
+    "A story without an interest keyword"
+  ],
+  "expected_coverage": {
+    "Nvidia launches new GPU": [
+      "Beta Feed"
+    ],
+    "A story without an interest keyword": []
+  },
+  "expected_filtered": [
+    "Best GPU deals"
+  ],
+  "editorial_notes": {
+    "Nvidia launches new GPU": "Relevant hardware headline; related Nvidia coverage should merge and remain accessible.",
+    "A story without an interest keyword": "Trusted sources can appear without matching INTERESTS.",
+    "Best GPU deals": "The SKIP rule should exclude a shopping/deals headline."
+  }
+}
